@@ -1,0 +1,39 @@
+# Data — never commit raw or processed datasets
+data/raw/
+data/processed/
+
+# Model artifacts — reproducible by running src/train_v2.py
+models/
+
+# Outputs — reproducible, not tracked
+outputs/models/
+outputs/figures/
+
+# Session / tooling artifacts
+.playwright-mcp/
+slide_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
